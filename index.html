@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#020604" />
+  <meta name="description" content="Suman Dey — Astroparticle Physics" />
+  <title>suman@research:~</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="crt"></div>
+  <div class="vignette"></div>
+  <div class="scanlines"></div>
+
+  <main class="terminal">
+    <header class="terminal-topbar">
+      <div class="window-title">suman@research:~</div>
+      <div class="window-lights">
+        <span></span><span></span><span></span>
+      </div>
+    </header>
+
+    <section class="screen" id="screen" aria-live="polite">
+      <div class="boot">
+        <div class="glow-logo">
+<pre>
+   SSS   u   u  m   m   aaa   n   n
+  S      u   u  mm mm  a   a  nn  n
+   SSS   u   u  m m m  aaaaa  n n n
+      S  u   u  m   m  a   a  n  nn
+   SSS    uuu   m   m  a   a  n   n
+</pre>
+        </div>
+
+        <div class="subtitle">
+          ASTROPARTICLE PHYSICS • PLASMA INSTABILITIES • PIC SIMULATIONS
+        </div>
+
+        <div class="divider">────────────────────────────────────────────────────────</div>
+
+        <div class="boot-line">
+          <span class="dim">[ system ]</span> terminal portfolio initialized
+        </div>
+        <div class="boot-line">
+          <span class="dim">[ user   ]</span> Suman Dey
+        </div>
+        <div class="boot-line">
+          <span class="dim">[ field  ]</span> relativistic plasmas / gamma-ray astrophysics
+        </div>
+        <div class="boot-line">
+          <span class="dim">[ hint   ]</span> type <span class="accent">help</span> to begin
+        </div>
+      </div>
+    </section>
+
+    <form class="command-line" id="terminalForm" autocomplete="off">
+      <span class="prompt" id="promptText">suman@research:~$</span>
+      <input
+        id="terminalInput"
+        type="text"
+        aria-label="Terminal command"
+        spellcheck="false"
+        autofocus
+      />
+      <span class="cursor"></span>
+    </form>
+
+    <div class="statusbar">
+      <span>ESC clear</span>
+      <span>↑↓ history</span>
+      <span>TAB complete</span>
+      <span id="clock"></span>
+    </div>
+  </main>
+
+  <script src="terminal.js"></script>
+</body>
+</html>
